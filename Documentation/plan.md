@@ -55,7 +55,7 @@ This document tracks the implementation progress and next steps for the SimpleCR
 - [x] Tests: AwesomeAssertions
 
 ### 7. Documentation ✅
-- [x] CLAUDE.md created with project guidance
+- [x] Agents.md created with project guidance
 - [x] .gitignore configured
 
 ---
